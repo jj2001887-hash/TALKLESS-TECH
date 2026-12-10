@@ -9,7 +9,7 @@ Building smart WhatsApp automation, pairing & deployment platforms, APIs and web
 [![Website](https://img.shields.io/badge/🌐_talkless.co.ke-0a0a0a?style=for-the-badge)](https://talkless.co.ke)
 [![Pair Bot](https://img.shields.io/badge/🔗_Pair_Bot-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://pair.talkless.co.ke)
 [![Deploy Hub](https://img.shields.io/badge/🚀_Deploy_Hub-7C3AED?style=for-the-badge)](https://hub.talkless.co.ke)
-[![API Hub](https://img.shields.io/badge/⚡_API_Hub-0EA5E9?style=for-the-badge)](https://talkless-api.vercel.app)
+[![API Hub](https://img.shields.io/badge/⚡_API_Hub-0EA5E9?style=for-the-badge)](https://api.talkless.co.ke)
 [![Panel](https://img.shields.io/badge/🖥️_Panel-F59E0B?style=for-the-badge)](https://panel.talkless.co.ke)
 
 ![Profile views](https://komarev.com/ghpvc/?username=talkless-tech&color=25D366&style=flat-square&label=Profile+views)
@@ -25,7 +25,7 @@ I am **TALKLESS**, the developer behind **TALKLESS TECH** — building WhatsApp 
 - 🤖 WhatsApp bots & automation (Baileys)
 - 🔗 Custom pairing codes & SESSION_ID platforms
 - 🚀 Bot deployment hubs with coins & countdowns
-- ⚡ APIs — music, weather, translate, lyrics, QR, currency & more
+- ⚡ APIs — [api.talkless.co.ke](https://api.talkless.co.ke): 87 endpoints, 66 free live (music, weather, translate, crypto, trivia, tools & more; Bot/AI queued)
 - 🌐 Websites, panels & tech services
 
 ## 🚀 Live Platforms
@@ -34,7 +34,7 @@ I am **TALKLESS**, the developer behind **TALKLESS TECH** — building WhatsApp 
 | --- | --- |
 | [pair.talkless.co.ke](https://pair.talkless.co.ke) | Pair your WhatsApp with a custom code — SESSION_ID delivered privately to your chat |
 | [hub.talkless.co.ke](https://hub.talkless.co.ke) | Deploy your bot with coins — 20-day runtime, live countdown, admin & support inbox |
-| [talkless-api.vercel.app](https://talkless-api.vercel.app) | TALKLESS TECH API Hub — music, weather, translate, lyrics, QR, currency & more |
+| [api.talkless.co.ke](https://api.talkless.co.ke) | TALKLESS TECH API Hub — 87 endpoints, 66 free live: music, weather, translate, crypto, trivia, tools & more (Bot/AI queued) |
 | [panel.talkless.co.ke](https://panel.talkless.co.ke) | Bot hosting panel for customers |
 | [talkless.co.ke](https://talkless.co.ke) | Official TALKLESS TECH website |
 
@@ -90,6 +90,7 @@ Have a bot, website or tech idea? Let us build it.
 - 🌍 Website: [talkless.co.ke](https://talkless.co.ke)
 - 🔗 Pair a bot: [pair.talkless.co.ke](https://pair.talkless.co.ke)
 - 🚀 Deploy a bot: [hub.talkless.co.ke](https://hub.talkless.co.ke)
+- ⚡ API Hub: [api.talkless.co.ke](https://api.talkless.co.ke)
 - 📍 Location: Kenya 🇰🇪
 - 💬 GitHub: [@talkless-tech](https://github.com/talkless-tech)
 
